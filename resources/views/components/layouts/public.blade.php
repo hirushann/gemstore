@@ -34,7 +34,6 @@
 
     <!-- Scripts -->
     @vite(['resources/css/app.css', 'resources/js/app.js'])
-    @fluxStyles
 
     <!-- Technical IDs -->
     @if(!empty($settings['google_analytics_id']))
