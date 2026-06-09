@@ -17,10 +17,10 @@ class AdminUserSeeder extends Seeder
 
         // ── Super Admin ────────────────────────────────────────────────────────
         $superAdmin = User::updateOrCreate(
-            ['email' => 'superadmin@gemstone.test'],
+            ['email' => 'hirushan@dayzsolutions.com'],
             [
                 'name'     => 'Super Admin',
-                'password' => bcrypt('password'),
+                'password' => bcrypt('elakiri123'),
                 'role'     => 'super_admin',
                 'is_active' => true,
             ]

@@ -79,7 +79,7 @@
         <flux:button variant="primary" icon="plus" href="{{ route('admin.gemstones.create') }}">Create Gemstone</flux:button>
         <flux:button variant="outline" icon="folder-open" href="{{ route('admin.categories.index') }}">Manage Categories</flux:button>
         <flux:button variant="outline" icon="shopping-bag" href="{{ route('admin.orders.index') }}">Manage Orders</flux:button>
-        <flux:button variant="outline" icon="cog-8-tooth" href="{{ route('admin.settings') }}">Settings</flux:button>
+        <flux:button variant="outline" icon="cog-8-tooth" href="{{ route('admin.settings.index') }}">Settings</flux:button>
     </div>
 
     <!-- Warnings Section (Only show if there are warnings) -->

@@ -8,10 +8,8 @@ use Illuminate\Support\Facades\Route;
 |--------------------------------------------------------------------------
 */
 
-// Public Homepage (redirects to catalogue for now)
-Route::get('/', function () {
-    return redirect()->route('gemstones.index');
-});
+// Public Homepage
+Route::get('/', \App\Livewire\Public\Home::class)->name('home');
 
 // Public Gemstone Catalogue
 Route::get('gemstones', \App\Livewire\Public\Catalogue\GemstoneCatalogue::class)->name('gemstones.index');

@@ -43,7 +43,15 @@ class Currency extends Model
     {
         return static::where('is_default', true)->first()
             ?? static::where('code', 'USD')->first()
-            ?? static::first();
+            ?? static::first()
+            ?? new static([
+                'code' => 'USD',
+                'name' => 'US Dollar',
+                'symbol' => '$',
+                'exchange_rate' => 1.0,
+                'is_default' => true,
+                'is_active' => true,
+            ]);
     }
 
     /**
